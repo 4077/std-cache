@@ -1,0 +1,12 @@
+{
+    "name": "fed/std-cache",
+    "version": "0.1.0",
+    "type": "ewma-module",
+    "description": "ewma module std-cache",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.5",
+        "fed/ewma": "*",
+        "fed/std": "*"
+    }
+}
