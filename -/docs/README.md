@@ -31,3 +31,8 @@ $data = cache()->jfile('my/data', ['id' => $id], function () use ($id) {
 
 - Не путать с ядровым `ewma\Cache\Cache` (`$app->cache`), который читает/пишет кеши ядра (`cache/autoload.php` и др.). `std-cache` — прикладной кеш по ключу.
 - `mode` по умолчанию — `read/write` (строки); `array` → `aread/awrite`; `json` → `jread/write`.
+
+## 0.1.1
+
+- `runtimeFlush()` — сбросить рантайм-кеш по путям.
+- JSON-файлы пишутся через `jwrite()`.
