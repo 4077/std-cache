@@ -53,6 +53,11 @@ class Svc
         }
     }
 
+    public function runtimeFlush()
+    {
+        $this->byPath = [];
+    }
+
     public function drop($path, $keyArgs = [])
     {
         $filePath = abs_path('cache', $path, jmd5($keyArgs));
@@ -120,7 +125,7 @@ class Svc
 
         if ($mode == 'json') {
             $readMethod = 'jread';
-            $writeMethod = 'write';
+            $writeMethod = 'jwrite';
         }
 
         return [$readMethod, $writeMethod];
